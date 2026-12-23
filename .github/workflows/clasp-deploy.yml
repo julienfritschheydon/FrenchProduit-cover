@@ -8,6 +8,10 @@ name: Déployer sur Apps Script (clasp)
 on:
   push:
     branches: [main]
+    paths:
+      - '*.js'
+      - '*.html'
+      - 'appsscript.json'
   workflow_dispatch:
 
 # Un seul push à la fois : évite deux déploiements qui se chevauchent.
